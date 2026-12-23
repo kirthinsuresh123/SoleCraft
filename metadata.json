@@ -1,0 +1,6 @@
+{
+  "name": "Treadwell Footwear",
+  "description": "Full-stack footwear storefront with user accounts, curated shoe catalog, wishlist, shopping bag, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
